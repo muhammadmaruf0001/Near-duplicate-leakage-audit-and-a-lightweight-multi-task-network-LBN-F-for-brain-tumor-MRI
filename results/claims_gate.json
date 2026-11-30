@@ -1,0 +1,21 @@
+{
+  "A2_bafr_nosup - A_baseline": "NOT supported",
+  "B_fixed - A2_bafr_nosup": "supported",
+  "B_fixed - A_baseline": "NOT supported",
+  "D_full - E_no_csff": "NOT supported",
+  "D_full - A_baseline": "NOT supported",
+  "D_full - U_unet": "supported",
+  "D_full - M_seg_only": "NOT supported",
+  "D_full - M_cls_gap": "NOT supported",
+  "D_full_RA - D_full": "NOT supported",
+  "G_robust_RA - G_robust": "NOT supported",
+  "D_full - best:U_unet_std": "supported",
+  "D_full - best:U_unet_pm": "supported",
+  "D_full - best:AttnUNet": "supported",
+  "D_full - best:TransUNet_lite": "supported",
+  "D_full - best:MobileUNet": "supported",
+  "G_robust - D_full": "supported",
+  "D_full - YOLO11n-seg_scratch_matched": "supported",
+  "G_robust - YOLO11n-seg_scratch_matched_robust": "supported",
+  "D_full - YOLO11n-seg_pretrained_REF": "inconclusive (< 3 seeds)"
+}

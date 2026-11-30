@@ -1,0 +1,18 @@
+# Core environment used by the Colab notebooks (Parts 1-9).
+# Install in a fresh environment with: pip install -r requirements.txt
+torch>=2.1
+torchvision>=0.16
+numpy>=1.24
+pandas>=2.0
+scipy>=1.11
+scikit-learn>=1.3
+scikit-image>=0.21
+opencv-python-headless>=4.8
+matplotlib>=3.7
+seaborn>=0.13
+Pillow>=10.0
+ultralytics>=8.3        # YOLO11 baselines
+grad-cam>=1.5           # Grad-CAM++/HiResCAM/LayerCAM/Score-CAM
+captum>=0.7              # Integrated Gradients / Occlusion
+tqdm>=4.66
+pyyaml>=6.0

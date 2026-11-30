@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Near-Duplicate Leakage Inflates Brain Tumor MRI Benchmarks: An Audited Evaluation of a Lightweight Multi-Task Network for Segmentation and Classification"
+authors:
+  - family-names: "Maruf"
+    given-names: "Md Mahmudul Islam"
+  - family-names: "Junaid"
+    given-names: "Md"
+  - family-names: "Sultana"
+    given-names: "Hajera"
+  - family-names: "Rafi"
+    given-names: "Md Naimul Islam"
+  - family-names: "Hasnat"
+    given-names: "Akash"
+date-released: 2026-11-30
+license: MIT
+repository-code: "https://github.com/muhammadmaruf0001/near-duplicate-leakage-audit-and-a-lightweight-multi-task-network-lbn-f-for-brain-tumor-mri"
+preferred-citation:
+  type: article
+  title: "Near-Duplicate Leakage Inflates Brain Tumor MRI Benchmarks: An Audited Evaluation of a Lightweight Multi-Task Network for Segmentation and Classification"
+  authors:
+    - family-names: "Maruf"
+      given-names: "Md Mahmudul Islam"
+    - family-names: "Junaid"
+      given-names: "Md"
+    - family-names: "Sultana"
+      given-names: "Hajera"
+    - family-names: "Rafi"
+      given-names: "Md Naimul Islam"
+    - family-names: "Hasnat"
+      given-names: "Akash"
+  journal: "Computer Methods and Programs in Biomedicine (submitted)"
+  year: 2026

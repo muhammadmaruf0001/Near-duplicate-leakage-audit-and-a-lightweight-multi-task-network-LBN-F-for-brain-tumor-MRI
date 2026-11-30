@@ -1,0 +1,12 @@
+{
+  "D_full - M_cls_gap": "NOT supported",
+  "D_full - M_cls_only": "supported",
+  "M_cls_gap - M_cls_only": "supported",
+  "G_robust - D_full": "NOT supported",
+  "D_full - E_no_csff": "NOT supported",
+  "D_full - best:U_unet_std": "supported",
+  "D_full - best:U_unet_pm": "supported",
+  "D_full - best:AttnUNet": "supported",
+  "D_full - best:TransUNet_lite": "supported",
+  "D_full - best:MobileUNet": "supported"
+}
